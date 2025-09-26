@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <title>My potfolio</title>
+</head>
+<body>
+
+        <header>
+        <div class="container">
+            <h2 class="logo">Bahaa Eldeen</h2>
+            <nav>
+                <ul>
+                    <li><a href="#landing">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#works">Projects</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+
+     <div class="landing"  id="landing">
+        <div class="container">
+       
+            <div class="me"><img src="photoss/487306335_2870781259768042_6976821878384599962_n.jpg" alt=""></div>
+            <div class="name">
+                <h1>Bahaa Eldeen Ahmed</h1>
+                <br>
+                <p>Front-End Developer passionate about creating modern, responsive, and user-friendly websites.</p>
+                <div class="social">
+                     
+                        <a href="https://www.facebook.com/bahaa.eldeen.ahmed.ramadan"  target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                        <a href=""  target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href=""  target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                        
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="about"  id="about">
+                <div class="Experience">
+                    <h2>Experience</h2>
+                    <hr>
+                    <p>    I have experience working as a <strong>Front-End Developer</strong>, 
+                building modern and responsive websites using 
+                <strong>HTML, CSS, JavaScript</strong>, and frameworks like 
+                <strong>React</strong>.</p>
+                   <p>
+                I have experience in turning design mockups into real, interactive web pages, 
+                optimizing websites for speed and performance, and ensuring cross-browser 
+                compatibility. I also follow best practices in <strong>clean code</strong>, 
+                <strong>SEO basics</strong>, and <strong>accessibility</strong>.
+            </p>
+                        <p>
+                I specialize in creating clean and structured code that is easy to read 
+                and maintain. My focus is always on writing efficient and optimized 
+                solutions that meet the client’s requirements.
+            </p>
+
+                </div>
+                <div class="Education">
+                        <h2>Education</h2>
+                        <hr>
+                        <p>    I studied <strong>Computer Science</strong> and I am passionate about 
+                continuous learning, exploring <strong>Web Development</strong>, 
+                and <strong>Cyber Security</strong>.</p>
+                  <h3>Goals</h3>
+                  <hr>
+            <p>
+                My goal is to become a professional <strong>Full-Stack Developer</strong> and 
+                contribute to real-world projects that solve problems and bring value to users. 
+                I am also exploring <strong>Pentesting & Network Security</strong> as part of my 
+                journey into Cyber Security, which I aim to integrate with my web development 
+                skills in the future.
+            </p>
+                </div>
+        </div>
+    </div>
+<div class="container">
+ <div class="myworks" id="works">
+        <div class="project"></div>
+        <div class="project"></div>
+        <div class="project"></div>
+        <div class="project"></div>
+        <div class="project"></div>
+        <div class="project"></div>
+        <div class="project"></div>
+        <div class="project"></div>
+        <div class="project"></div>
+    </div>
+</div>
+   <footer id="contact">
+        <div class="container">
+            <p>© 2025 Bahaa Eldeen Ahmed. All Rights Reserved.</p>
+        </div>
+    </footer>
+  <script>
+    let lastScroll = 0;
+    const header = document.querySelector("header");
+
+    window.addEventListener("scroll", () => {
+      let currentScroll = window.pageYOffset;
+
+      if (currentScroll > lastScroll) {
+        header.style.top = "-80px";
+      } else {
+        header.style.top = "0";
+      }
+
+      lastScroll = currentScroll;
+    });
+  </script>
+</body>
+</html>
+
